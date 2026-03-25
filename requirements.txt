@@ -1,0 +1,10 @@
+torch
+transformers
+streamlit
+textstat
+seaborn
+matplotlib
+scikit-learn
+datasets
+pandas
+numpy
